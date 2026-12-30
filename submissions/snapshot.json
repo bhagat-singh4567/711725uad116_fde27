@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-30T10:22:59Z",
+  "generated_at": "2026-12-30T10:23:28Z",
   "installation_id": "cc236880-6d07-4def-999a-b12227245ef5",
   "integrity_flags": [],
-  "log_head_hash": "5f37f73f663353840505733cfc83ccf3102894929cef5875851725af18f0276b",
-  "log_head_seq": 29,
-  "previous_commit": "2c8bbfa43da638fbb17dc45efae29adf7a828710",
-  "previous_snapshot_hash": "2a0571cb7d549544b3b0e3396295bd62b39c72224d5ae688526a65d17ae930f0",
+  "log_head_hash": "b9640ffab5c0ca121e7aa969e2e3cfd1b4684dc5fdb6cdf449b8baa662162dbc",
+  "log_head_seq": 30,
+  "previous_commit": "f2387bfe08d0a72db23a609e7cc1fe00785d7269",
+  "previous_snapshot_hash": "03fc8f8a682f91f37c9ed7759b56402f8affb95af226f8b93b051ecf73ec8899",
   "sealed_count": 10,
   "sealed_head_sha256": "04889398329b3b59e9f0ab8eda69fb6dc52cdc402db56d324e4956a106ef2815",
-  "snapshot_id": "9922508b-4098-4af2-914f-358f6b50cad5",
+  "snapshot_id": "665b2be5-f9a6-4102-aad0-e9ea4c0b8461",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -181,9 +181,12 @@
         "activities": [
           {
             "activity_id": "d2-branches",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "d2-clean-answer",
@@ -285,7 +288,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 1,
+        "activities_passed": 2,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d02-decisions"
@@ -2987,7 +2990,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 71
+    "xp_total": 77
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
