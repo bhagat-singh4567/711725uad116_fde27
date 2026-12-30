@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-30T10:26:45Z",
+  "generated_at": "2026-12-30T10:28:15Z",
   "installation_id": "cc236880-6d07-4def-999a-b12227245ef5",
   "integrity_flags": [],
-  "log_head_hash": "4f3ddf972d1d49895eb795b84ef6a75754ce6e74db6e280b27f2dfe7ae607c6d",
-  "log_head_seq": 33,
-  "previous_commit": "b98a814b18eb24d8323a9a57149e5814ff8168af",
-  "previous_snapshot_hash": "7ba168689339d9f921d756c78a667da63443585aaf5def0b80d407b07ae22645",
+  "log_head_hash": "2df1a204300d04ea0d1bfe5c57bc036c4897c45b760bc7bc152849b197fda0c5",
+  "log_head_seq": 34,
+  "previous_commit": "7f8106fa9cee4754400b40aa16c7f3afad5a77ad",
+  "previous_snapshot_hash": "5995b08a464acdd65f146a33858c73c311a4a7e681773c4a77fa6a13d7dd7d24",
   "sealed_count": 10,
   "sealed_head_sha256": "04889398329b3b59e9f0ab8eda69fb6dc52cdc402db56d324e4956a106ef2815",
-  "snapshot_id": "b93a7ac8-0817-468c-b592-333d9265cecb",
+  "snapshot_id": "fe31b574-7943-43c9-80ad-267196b8a76d",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -190,9 +190,12 @@
           },
           {
             "activity_id": "d2-clean-answer",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 4,
+              "score": 4
+            },
+            "passed": true
           },
           {
             "activity_id": "d2-fill-discount",
@@ -297,7 +300,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 5,
+        "activities_passed": 6,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d02-decisions"
@@ -2999,7 +3002,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 95
+    "xp_total": 101
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
@@ -3008,6 +3011,7 @@
     "work/d01-first-program/d1-print-heading.py.age",
     "work/d01-first-program/d1-room-cost.py.age",
     "work/d01-first-program/d1-two-hostels.py.age",
+    "work/d02-decisions/d2-clean-answer.py.age",
     "work/d02-decisions/d2-fix-limit.py.age",
     "work/d02-decisions/d2-gate-program.py.age"
   ]
