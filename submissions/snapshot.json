@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-31T10:06:58Z",
+  "generated_at": "2026-12-31T10:07:51Z",
   "installation_id": "cc236880-6d07-4def-999a-b12227245ef5",
   "integrity_flags": [],
-  "log_head_hash": "70e6106a2b3e930ef9fe9aef368d8e32de7483c4b8db47523bcc294028f0429b",
-  "log_head_seq": 63,
-  "previous_commit": "c716e55abd3426ae2c7eed849e24476460f58545",
-  "previous_snapshot_hash": "f9955871f63760c7964a1e9ceb4d78e83295f182598e2c5d6c78d7fde9856027",
+  "log_head_hash": "854b02be975b39c39236f527f4f4c116cecb94e7332a3c5f9e3e3c409e254101",
+  "log_head_seq": 64,
+  "previous_commit": "7cfe2cb3da7b7aa82682f54ead5f897f8447ef28",
+  "previous_snapshot_hash": "6ce2de5adb74e4b44c9fd22427ecf96a7a04eb6e2cd0f15b7da26fafb2901439",
   "sealed_count": 13,
   "sealed_head_sha256": "9548fc38ba20c9c1b4fc459aa4bd1f9b30c89394af9cd96fd2bc2f3aa8a93dae",
-  "snapshot_id": "a6047745-97d1-463c-b688-afcffe90d82f",
+  "snapshot_id": "af51816f-cf43-401d-bb15-efee78a4fb6e",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -337,9 +337,12 @@
           },
           {
             "activity_id": "d3-days-to-finish",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 4,
+              "score": 4
+            },
+            "passed": true
           },
           {
             "activity_id": "d3-fill-total",
@@ -456,7 +459,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d03-loops"
@@ -3048,7 +3051,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 182
+    "xp_total": 188
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
@@ -3064,6 +3067,7 @@
     "work/d02-decisions/d2-repair-cost.py.age",
     "work/d02-decisions/d2-room-check.py.age",
     "work/d03-loops/d3-count-urgent.py.age",
+    "work/d03-loops/d3-days-to-finish.py.age",
     "work/d03-loops/d3-fix-endless.py.age",
     "work/d03-loops/d3-fix-reset.py.age",
     "work/d03-loops/d3-print-rooms.py.age",
